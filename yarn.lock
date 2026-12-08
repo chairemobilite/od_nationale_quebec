@@ -6748,13 +6748,13 @@ __metadata:
   linkType: hard
 
 "cross-spawn@npm:^7.0.3, cross-spawn@npm:^7.0.6":
-  version: 7.0.6
-  resolution: "cross-spawn@npm:7.0.6"
+  version: 7.1.2
+  resolution: "cross-spawn@npm:7.1.2"
   dependencies:
     path-key: "npm:^3.1.0"
     shebang-command: "npm:^2.0.0"
     which: "npm:^2.0.1"
-  checksum: 10c0/053ea8b2135caff68a9e81470e845613e374e7309a47731e81639de3eaeb90c3d01af0e0b44d2ab9d50b43467223b88567dfeb3262db942dc063b9976718ffc1
+  checksum: 10c0/cecdc14aceff68436dd7472d0a64dc26c7e60bdd976089380c0ec2fccb8fe6ac31a9c4832f573f28b4b6e4c8c091baae8ea93ce4254ad26934b590cad26680d1
   languageName: node
   linkType: hard
 
@@ -7550,15 +7550,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"dompurify@npm:^3.4.17":
-  version: 3.4.17
-  resolution: "dompurify@npm:3.4.17"
+"dompurify@npm:^3.5.0":
+  version: 3.5.1
+  resolution: "dompurify@npm:3.5.1"
   dependencies:
     "@types/trusted-types": "npm:^2.0.7"
   dependenciesMeta:
     "@types/trusted-types":
       optional: true
-  checksum: 10c0/6a12251ef5e700fc91b6d96d33e9f8b5fd590c55276f632cf42d182c5808e9f48d5bef435ab26eac235dfcc05ed8fe95e1c8308dcc502bf1050e561f14d0361a
+  checksum: 10c0/5c61504ed2f7ecb45b5f095926dcc0df1fd1115874269707b7c1adf72a12d30a94b6a8a3d5696822b7e0aa8e85e1da1322b0d86d1f7f7050ad486403cd5a1d81
   languageName: node
   linkType: hard
 
@@ -8287,7 +8287,7 @@ __metadata:
     chaire-lib-backend: "workspace:^"
     chaire-lib-common: "workspace:^"
     connect-session-knex: "npm:^4.0.2"
-    dompurify: "npm:^3.4.17"
+    dompurify: "npm:^3.5.0"
     eslint: "npm:^10.13.0"
     eslint-plugin-n: "npm:^18.5.0"
     evolution-common: "workspace:^"
@@ -8339,7 +8339,7 @@ __metadata:
     eslint: "npm:^10.13.0"
     eslint-plugin-n: "npm:^18.5.0"
     geojson-validation: "npm:^1.0.2"
-    i18next: "npm:^26.0.6"
+    i18next: "npm:^26.7.2"
     jest: "npm:^30.5.2"
     jest-each: "npm:^30.5.2"
     lodash: "npm:^4.18.1"
@@ -8382,7 +8382,7 @@ __metadata:
     copy-webpack-plugin: "npm:^14.0.0"
     d3: "npm:^7.9.0"
     date-fns: "npm:^4.1.0"
-    dompurify: "npm:^3.4.17"
+    dompurify: "npm:^3.5.0"
     eslint: "npm:^10.13.0"
     eslint-plugin-n: "npm:^18.5.0"
     eslint-plugin-react: "npm:^7.37.5"
@@ -8393,7 +8393,7 @@ __metadata:
     highcharts: "npm:^12.6.2"
     highcharts-react-official: "npm:^3.2.1"
     html-webpack-plugin: "npm:^5.6.5"
-    i18next: "npm:^26.0.6"
+    i18next: "npm:^26.7.2"
     i18next-browser-languagedetector: "npm:^8.2.1"
     i18next-fs-backend: "npm:^2.6.6"
     i18next-intervalplural-postprocessor: "npm:^3.0.0"
@@ -8418,7 +8418,7 @@ __metadata:
     react-markdown: "npm:^10.1.0"
     react-modal: "npm:^3.16.3"
     react-redux: "npm:^9.2.0"
-    react-router: "npm:^7.18.2"
+    react-router: "npm:^7.18.7"
     react-select: "npm:^5.10.2"
     react-spinners: "npm:^0.17.0"
     react-table: "npm:^7.8.0"
@@ -8467,7 +8467,7 @@ __metadata:
     evolution-common: "workspace:^"
     evolution-frontend: "workspace:^"
     express: "npm:^5.2.1"
-    i18next: "npm:^26.0.6"
+    i18next: "npm:^26.7.2"
     jest: "npm:^30.5.2"
     jest-each: "npm:30.5.2"
     knex: "npm:^3.1.0"
@@ -9608,17 +9608,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"i18next@npm:^26.0.6":
-  version: 26.0.6
-  resolution: "i18next@npm:26.0.6"
-  dependencies:
-    "@babel/runtime": "npm:^7.29.2"
+"i18next@npm:^26.0.6, i18next@npm:^26.7.2":
+  version: 26.7.2
+  resolution: "i18next@npm:26.7.2"
   peerDependencies:
-    typescript: ^5 || ^6
+    typescript: ^5 || ^6 || ^7
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 10c0/3a2d81352393657fabf9903990e6cc3232ff4935ea131ecf6326d80aaf8394f7cb1099a00cad705ecc5b083ffcba80f45e6e77dfa2ca16c64ce1ef4c9de2d9c9
+  checksum: 10c0/671576c1a225e10994cff250dfc44585fcccc4486cda4162caadbefe5287052e56998fe80aa15e36e1c441215b601770702a820fd1dc5511255bc4ad514aa2cf
   languageName: node
   linkType: hard
 
@@ -12512,7 +12510,7 @@ __metadata:
     evolution-frontend: "workspace:^"
     evolution-interviewer: "workspace:^"
     express: "npm:^5.2.1"
-    i18next: "npm:^26.0.6"
+    i18next: "npm:^26.7.2"
     jest: "npm:^30.2.0"
     jest-each: "npm:^30.2.0"
     lodash: "npm:^4.18.1"
@@ -12524,7 +12522,7 @@ __metadata:
     react: "npm:^19.2.3"
     react-dom: "npm:^19.2.3"
     react-i18next: "npm:^16.5.6"
-    react-router: "npm:^7.18.2"
+    react-router: "npm:^7.18.7"
     recharts: "npm:^3.2.1"
     typescript: "npm:^5.9.3"
     typescript-eslint: "npm:^8.72.0"
@@ -13675,19 +13673,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-router@npm:^7.18.2":
-  version: 7.18.2
-  resolution: "react-router@npm:7.18.2"
+"react-router@npm:^7.18.2, react-router@npm:^7.18.7":
+  version: 7.18.7
+  resolution: "react-router@npm:7.18.7"
   dependencies:
     cookie: "npm:^1.0.1"
     set-cookie-parser: "npm:^2.6.0"
   peerDependencies:
+    "@types/react": ">=18"
     react: ">=18"
     react-dom: ">=18"
   peerDependenciesMeta:
+    "@types/react":
+      optional: true
     react-dom:
       optional: true
-  checksum: 10c0/513b04adf020fcf95124557418e003d16b175765045332858d5817b045e49dfe33b529c4871c57b0cddf24fa5432589ffc45d1a9a5b398b069f02adb755fab15
+  checksum: 10c0/6c7010ae75e15d55c663921f7e7083ec2bbb4859d70158f11e24f28f97132317abf9aaa4a2545b34da35623ee26a67f0367016c1d10a9c261f5c7ae518e352d0
   languageName: node
   linkType: hard
 
@@ -15224,8 +15225,8 @@ __metadata:
   linkType: hard
 
 "terser@npm:^5.10.0, terser@npm:^5.31.1":
-  version: 5.44.1
-  resolution: "terser@npm:5.44.1"
+  version: 5.51.4
+  resolution: "terser@npm:5.51.4"
   dependencies:
     "@jridgewell/source-map": "npm:^0.3.3"
     acorn: "npm:^8.15.0"
@@ -15233,7 +15234,7 @@ __metadata:
     source-map-support: "npm:~0.5.20"
   bin:
     terser: bin/terser
-  checksum: 10c0/ee7a76692cb39b1ed22c30ff366c33ff3c977d9bb769575338ff5664676168fcba59192fb5168ef80c7cd901ef5411a1b0351261f5eaa50decf0fc71f63bde75
+  checksum: 10c0/eae8fe3d3c7f3f214df468141ce85f6e9be99d34ce21500e335bb48e432f323b15058be9142f04f030c749e6f3db159d6c05e060f88a164e057887716df47785
   languageName: node
   linkType: hard
 
