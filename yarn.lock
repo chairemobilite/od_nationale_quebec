@@ -12517,7 +12517,7 @@ __metadata:
     moment: "npm:^2.31.0"
     moment-business-days: "npm:^1.2.0"
     moment-timezone: "npm:^0.5.46"
-    papaparse: "npm:^5.5.3"
+    papaparse: "npm:^5.7.1"
     prettier: "npm:^3.9.10"
     react: "npm:^19.2.3"
     react-dom: "npm:^19.2.3"
@@ -12701,9 +12701,16 @@ __metadata:
   linkType: hard
 
 "papaparse@npm:^5.5.3":
-  version: 5.5.3
-  resolution: "papaparse@npm:5.5.3"
-  checksum: 10c0/623aae6a35703308fd5a39d616fb3837231ebc70697346355ea508154d3f24df75b6554b736afc1924192205518a5db14e75f5e1cf35d154326050a37cdd9447
+  version: 5.7.2
+  resolution: "papaparse@npm:5.7.2"
+  checksum: 10c0/c972043024026c644866b46a4ebef3af7d5a5ef6babaedb9b332de2c2f86fbec1dd10974d40674a5b932549846ebd34907c6df5ae6915a796ddcece1fa728ef3
+  languageName: node
+  linkType: hard
+
+"papaparse@npm:^5.7.1":
+  version: 5.7.1
+  resolution: "papaparse@npm:5.7.1"
+  checksum: 10c0/623319ba95fb35b3d1b105810649545e2e615b842c4ed2fb76217640a0e3343f51ef09163b32bff8df9f47efaa7e528457773da5b434fbf95beee742f3854a1b
   languageName: node
   linkType: hard
 
